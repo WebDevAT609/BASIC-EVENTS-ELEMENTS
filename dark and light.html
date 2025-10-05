@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Light mode and dark mode</title>
+    <style>
+        body {
+            text-align: center;
+        }
+
+        #btn {
+            font-size: 20px;
+            padding: 3px 6px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur harum vitae expedita corrupti iste beatae porro
+        commodi impedit, sint iusto error at quidem praesentium dolore dolorem. Voluptas, quis et. Quia voluptates
+        doloremque, explicabo repellendus sequi recusandae saepe similique quod sapiente molestiae consectetur
+        inventore, vel tempora voluptatum aliquam at eveniet obcaecati. Molestiae, eius itaque culpa atque non odio
+        explicabo quisquam expedita veniam est? Tempora dignissimos perspiciatis at eum natus asperiores et impedit qui
+        ex soluta voluptate iste vel, hic iure ab sunt ut suscipit unde! Magnam aliquid eos autem optio natus
+        praesentium maiores enim dolorem saepe! Optio ut nam minus maxime dicta deleniti unde nesciunt facilis placeat
+        labore? Esse qui, reprehenderit possimus aut voluptatum consequuntur deserunt dignissimos? Ipsam perferendis
+        magnam voluptatibus illum assumenda aut facere et necessitatibus iusto non dolorum architecto officiis enim vero
+        voluptate ex dolorem, maiores itaque quaerat autem facilis incidunt at ipsa! At molestiae tempore repellat,
+        omnis necessitatibus quibusdam nam numquam maiores! Odio, corrupti aliquid cupiditate neque laboriosam minima
+        quo corporis, inventore quam vitae delectus adipisci deleniti sapiente pariatur aperiam iste id. Repellat at
+        quidem repellendus perferendis perspiciatis quaerat ratione laboriosam veniam ipsum eius a rem assumenda quia,
+        commodi voluptates esse dicta iste omnis natus. Quis, possimus fuga.</p>
+
+    <button id="btn">Change Theme</button>
+
+
+    <script>
+
+        let btn = document.querySelector('#btn')
+        let body = document.querySelector('body')
+        let mode = "light"
+
+        btn.addEventListener("click", () => {
+            if (mode === "light") {
+                mode = "dark"
+                body.style.backgroundColor = "#212121"
+                body.style.color = "#fff"
+                console.log(mode)
+            } else {
+                mode = "light"
+                body.style.backgroundColor = "#fff"
+                body.style.color = "black"
+                console.log(mode)
+            }
+        })
+
+    </script>
+
+</body>
+
+</html>
